@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68,<90"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "textutils"
+version = "0.1.0"
+description = "Small, dependency-free string helper functions."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8,<10",
+    "ruff>=0.6,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
